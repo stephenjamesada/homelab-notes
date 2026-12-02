@@ -1,7 +1,6 @@
 # ADR-0001: Ansible
 
-Date: 2026-12-02
-Status: Proposed
+Date: 2026-12-02 | Status: Proposed
 
 ## Context
 
