@@ -1,7 +1,7 @@
 # ADR: <title>
 
 Date:
-Status: Proposed | Accepted | Deprecated
+Status: Proposed | Accepted | Rejected | Deprecated | Superseded
 
 ## Context
 
