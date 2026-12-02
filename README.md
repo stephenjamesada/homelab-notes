@@ -1,88 +1,13 @@
-# homelab-notes
+# Homelab Notes
 
-## Purpose
+A repository documenting the infrastructure and process of my homelab.
 
-Operational and architectural documentation for my personal Linux homelab.
+See the infrastructure [here](https://github.com/stephenjamesada/homelab-infrastructure)
 
-The purpose of this repository is to track how this system is designed, operated, and maintained.
+## Repository Contents
 
----
+- ADRs: The bread and butter of the repository, tracking the decisions I make for the homelab,
+and the why's behind those decisions.
 
-## What this is / isn't
-
-### This is
-
-Documentation for:
-
-- Architecture
-- Operational runbooks
-- Incident reports
-- Troubleshooting logs
-- Architecture Decision Records (ADRs)
-- Retrospectives and change tracking
-
-### This is not
-
-- IaC / Infrastructure-as-Code (see [homelab-infrastructure](https://github.com/stephenjamesada/homelab-infrastructure))
-- Scripts/automation tooling (see [scripts](https://github.com/stephenjamesada/scripts))
-- System configuration files (see [dotfiles](https://github.com/stephenjamesada/dotfiles))
-
----
-
-## How to use this repo
-
-### Writing new document
-
-1. Copy a template from `_templates`
-2. Place into the right folder
-3. Follow the format strictly, but keep the content concise
-
-Example:
-
-```bash
-cp _templates/incident.md incidents/2026-06-ssh-lockout.md
-```
-
----
-
-## The Mental Model
-
-- `/architecture` -> what exists
-- `/runbooks` -> how to operate it
-- `/decisions` -> why it's this way
-- `/incidents` -> what broke
-- `/troubleshooting` -> how it was diagnosed
-- `/retrospectives` -> synthesis over time
-
----
-
-## Directory Structure
-
-```
-.
-├── architecture
-├── CHANGELOG.md
-├── decisions
-├── glossary.md
-├── incidents
-├── README.md
-├── retrospectives
-├── runbooks
-├── _templates
-│   ├── adr.md
-│   ├── architecture.md
-│   ├── incident.md
-│   ├── retro.md
-│   ├── runbook.md
-│   └── troubleshooting.md
-└── troubleshooting
-```
-
----
-
-## Severity Levels
-
-- P1: Critical
-- P2: Major
-- P3: Minor
-- P4: Cosmetic / Informational
+Runbooks will be the second priority, to represent how I work inside my homelab and how I track
+repetition in my work, as well as how to fix potential problems.
