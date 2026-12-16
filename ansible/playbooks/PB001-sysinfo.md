@@ -2,7 +2,7 @@
 
 ## Playbook
 
-- [sysinfo.yml](https://github.com/stephenjamesada/homelab-infrastructure/blob/main/ansible/playbooks/sysinfo.yml)
+- [sysinfo.yml](https://github.com/stephenjamesada/homelab-infrastructure/blob/main/ansible/playbooks/system-info.yml)
 
 ---
 

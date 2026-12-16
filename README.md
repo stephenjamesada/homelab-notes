@@ -8,5 +8,6 @@ See the infrastructure [here](https://github.com/stephenjamesada/homelab-infrast
 
 ## Repository Contents
 
-- [Markdown templates](_templates)
-- [ADRs](decisions)
+- [Markdown templates](_templates/README.md)
+- [ADRs](decisions/README.md)
+- [Ansible Playbooks](ansible/README.md)
