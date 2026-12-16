@@ -1,8 +1,8 @@
-# PB-001: `sysinfo.yml`
+# PB-001: `system-info.yml`
 
 ## Playbook
 
-- [sysinfo.yml](https://github.com/stephenjamesada/homelab-infrastructure/blob/main/ansible/playbooks/system-info.yml)
+- [system-info.yml](https://github.com/stephenjamesada/homelab-infrastructure/blob/main/ansible/playbooks/system-info.yml)
 
 ---
 
