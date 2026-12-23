@@ -9,5 +9,6 @@ See the infrastructure [here](https://github.com/stephenjamesada/homelab-infrast
 ## Repository Contents
 
 - [Markdown templates](_templates/README.md)
-- [ADRs](decisions/README.md)
+- [Architecture Decision Records (ADRs)](decisions/README.md)
 - [Ansible Playbooks](ansible/README.md)
+- TODO.md           → What currently needs doing in the lab or in this repo
